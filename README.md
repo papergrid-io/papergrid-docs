@@ -1,25 +1,19 @@
 # Papergrid
 
-**A quiet, battery-free e-ink desktop companion.**
+A quiet, battery-free e-ink desk companion built for modern workflows and AI agents.
 
-Website & Early Access Waitlist: [https://papergrid.io](https://papergrid.io)  
-Contact: `hello@papergrid.io`
+**Currently in pre-launch (Early Access waitlist open).**  
+Join the waitlist at [papergrid.io](https://papergrid.io)
 
----
+## Why Papergrid?
 
-## About
+- **Quiet by design:** An always-on monochrome e-ink display that blends into your desk without glowing notifications or fan noise.
+- **Plug in and forget:** Powered cleanly over USB Type-C—no batteries to manage, charge, or replace.
+- **Built for your workflow:** Local HTTP & MCP-ready controls designed to connect cleanly with scripts, dashboards, and AI agents.
 
-Papergrid is a minimal monochrome e-ink display designed as a calm second surface for your desk.
+## Documentation Status
 
-- **Glare-free & quiet:** High-contrast e-ink without blue light or constant interruptions.
-- **Battery-free (USB-C):** Built for reliable, always-on desktop use.
-- **Local-first by design:** Created for everyday focus, with open integration docs and developer tools planned alongside our hardware release.
-
-## Status
-
-**Currently in v1 prototyping (Early Access Waitlist open).**
-
-Public documentation, setup guides, and developer resources will be published in this repository as early access approaches release.
+API specs, MCP integration guides, and example workflows will be published here as we approach Early Access.
 
 ---
 
