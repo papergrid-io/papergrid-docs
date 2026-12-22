@@ -2,7 +2,7 @@
 
 **A quiet, battery-free e-ink desktop companion.**
 
-Website & Batch 1 Waitlist: [https://papergrid.io](https://papergrid.io)  
+Website & Early Access Waitlist: [https://papergrid.io](https://papergrid.io)  
 Contact: `hello@papergrid.io`
 
 ---
@@ -17,9 +17,9 @@ Papergrid is a minimal monochrome e-ink display designed as a calm second surfac
 
 ## Status
 
-**Currently in v1 prototyping (Batch 1 Waitlist open).**
+**Currently in v1 prototyping (Early Access Waitlist open).**
 
-Public documentation, setup guides, and developer resources will be published in this repository as the first hardware batch approaches release.
+Public documentation, setup guides, and developer resources will be published in this repository as early access approaches release.
 
 ---
 
